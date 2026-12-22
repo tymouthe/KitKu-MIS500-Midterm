@@ -1,0 +1,9 @@
+Issue checked,Finding,Treatment
+Aggregate rows mixed with economies,12 of 153 national rows in 2024,Removed in SQL (no region code)
+Duplicate rows / keys,0 / 0,None needed
+Module not asked,66 of 141 economies lack con30f,"Excluded, not imputed; scope limited to 75 economies"
+Missing values inside the sample,0 cells in 8 variables,Complete cases
+Values outside 0-1,0,Kept; shown as percentages
+Learners or earners exceed internet users,0,Logically consistent
+IQR outliers,9 flags; GDP per capita skew = 1.78,Kept (real economies); GDP logged
+Suppressed subgroup cells,con30f missing in 12 of 12 Cambodian subgroups,Subgroup analysis uses online learning instead
